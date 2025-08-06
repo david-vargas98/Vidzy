@@ -97,6 +97,11 @@
             </Dependent>
           </ReferentialConstraint>
         </Association>
+        <EnumType Name="Classification" UnderlyingType="Byte">
+          <Member Name="Silver" Value="1" />
+          <Member Name="Gold" Value="2" />
+          <Member Name="Platinum" Value="3" />
+        </EnumType>
       </Schema>
     </edmx:ConceptualModels>
     <!-- C-S mapping content -->
