@@ -12,11 +12,11 @@ namespace Vidzy
         {
             var dbContext = new VidzyEntities();
 
-            dbContext.AddVideo("Superman", new DateTime(2025, 7, 02), "Action");
+            dbContext.AddVideo("Superman Again", new DateTime(2025, 7, 02), "Action");
 
-            dbContext.AddVideo("Fantastic Four", new DateTime(2025, 7, 25), "Action");
+            dbContext.AddVideo("Fantastic Four Again", new DateTime(2025, 7, 25), "Action");
 
-            dbContext.AddVideo("Scream", new DateTime(2000, 7, 15), "Horror");
+            dbContext.AddVideo("Scream Again", new DateTime(2000, 7, 15), "Horror");
 
         }
     }
